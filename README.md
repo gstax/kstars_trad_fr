@@ -281,5 +281,6 @@ Outils complémentaires pour une passe ponctuelle plus poussée :
   fenêtre) ; deux infobulles `kstars.kcfg` du carré de guidage corrigées.
   Après coup : les scripts de lots mettaient une espace normale au lieu de
   l'insécable (repéré par pology) ; corrigé et relancé. Doc : rien à traduire.
-  Branche `kstars-2026-12-02`, MR !29 :
+  Branche `kstars-2026-12-02`, MR !29, fusionnée le jour même (summit
+  identique à notre kstars.po) :
   https://invent.kde.org/localization/l10n-fr/-/merge_requests/29
