@@ -28312,398 +28312,363 @@ msgstr "Carré de guidage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:297
-#, fuzzy, kde-format
-#| msgid "Image: the star shapes in the failed frame were not measured."
+#, kde-format
 msgid "Image: the guide frame was not measured."
-msgstr "Image : la forme des étoiles dans la pose en échec n'a pas été mesurée."
+msgstr "Image : la pose de guidage n'a pas été mesurée."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:305
-#, fuzzy, kde-format
+#, kde-format
 msgid "The guide frame has %1 round stars."
-msgstr "Le cadre guide a %1 étoiles rondes."
+msgstr "La pose de guidage contient %1 étoiles rondes."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:308
-#, fuzzy, kde-format
-#| msgid "Only %1 stars were found in the failed frame."
+#, kde-format
 msgid "Only %1 stars were found in the guide frame."
-msgstr "Seules %1 étoiles ont été trouvées dans la pose en échec."
+msgstr "Seules %1 étoiles ont été trouvées dans la pose de guidage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:312
-#, fuzzy, kde-format
-#| msgid "Connect the camera"
+#, kde-format
 msgid "Focus the guide camera"
-msgstr "Connecter la caméra"
+msgstr "Faire la mise au point de la caméra de guidage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:313
-#, fuzzy, kde-format
-#| msgid "The image is good: %1 round stars with a median HFR of %2 pixels."
+#, kde-format
 msgid "The stars in the guide frame are discs or rings with a median HFR of %1 pixels."
-msgstr "L'image est bonne : %1 étoiles rondes avec un HFR médian de %2 pixels."
+msgstr "Les étoiles de la pose de guidage forment des disques ou des anneaux, avec un HFR médian de %1 pixels."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:315
-#, fuzzy, kde-format
+#, kde-format
 msgid "Loop guide exposures and adjust the guide scope focus until the stars are small points."
-msgstr "Loop guide les expositions et ajuster la portée du guide jusqu'à ce que les étoiles soient de petits points."
+msgstr "Lancez des poses de guidage en boucle et ajustez la mise au point de la lunette guide jusqu'à ce que les étoiles soient de petits points."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:316
-#, fuzzy, kde-format
+#, kde-format
 msgid "Lock the focuser of the guide scope, so it does not slip."
-msgstr "Verrouillez le focuser de la portée du guide, de sorte qu'il ne glisse pas."
+msgstr "Bloquez le porte-oculaire de la lunette guide pour qu'il ne glisse pas."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:327
-#, fuzzy, kde-format
-#| msgid "Use a shorter exposure."
+#, kde-format
 msgid "Use a shorter guide exposure."
-msgstr "Utilisez une exposition plus courte."
+msgstr "Utilisez une exposition de guidage plus courte."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:367 ekos/guide/guidediagnosis.cpp:392
-#, fuzzy, kde-format
-#| msgid "Remove DEC backlash in guide calibration"
+#, kde-format
 msgid "Remove the DEC backlash before calibrating"
-msgstr "Suppression du jeu DEC dans la calibration du guide"
+msgstr "Supprimer le jeu DEC avant la calibration"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:368 ekos/guide/guidediagnosis.cpp:393
-#, fuzzy, kde-format
+#, kde-format
 msgid "Calibration then takes up the DEC backlash before it measures."
-msgstr "L'étalonnage reprend ensuite la réaction de la DEC avant qu'elle ne mesure."
+msgstr "La calibration rattrape alors le jeu en DEC avant de mesurer."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:408
-#, fuzzy, kde-format
-#| msgid "Stream tracking calibration pulse step (ms)"
+#, kde-format
 msgid "Lower the calibration pulse to %1 ms"
-msgstr "Pas d'impulsion de calibration du suivi sur flux (ms)"
+msgstr "Réduire l'impulsion de calibration à %1 ms"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:409
-#, fuzzy, kde-format
+#, kde-format
 msgid "Shorter pulses keep the star inside the guide square."
-msgstr "Des impulsions plus courtes maintiennent l'étoile à l'intérieur du carré guide."
+msgstr "Des impulsions plus courtes maintiennent l'étoile dans le carré de guidage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:424 ekos/guide/guidediagnosis.cpp:738
-#, fuzzy, kde-format
-#| msgid "Select a camera in the optical train"
+#, kde-format
 msgid "Select a guide camera in the optical train"
-msgstr "Sélectionner une caméra dans le train optique"
+msgstr "Sélectionner une caméra de guidage dans le train optique"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:424 ekos/guide/guidediagnosis.cpp:738
-#, fuzzy, kde-format
-#| msgid "The optical train of Align has no camera."
+#, kde-format
 msgid "The guide optical train has no camera."
-msgstr "Le train optique de l'alignement ne comporte aucune caméra."
+msgstr "Le train optique du guidage ne comporte aucune caméra."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:431 ekos/guide/guidediagnosis.cpp:755
-#, fuzzy, kde-format
+#, kde-format
 msgid "Select where the guide pulses go"
-msgstr "Sélectionnez où les impulsions guide vont"
+msgstr "Choisir la destination des impulsions de guidage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:432 ekos/guide/guidediagnosis.cpp:756
-#, fuzzy, kde-format
+#, kde-format
 msgid "The guide optical train has no Guide Via device: select the mount, or the camera for an ST4 cable."
-msgstr "Le train optique guide n'a pas de dispositif Guide Via : sélectionnez le montage ou la caméra pour un câble ST4."
+msgstr "Le train optique du guidage n'a pas de périphérique « Guider via » : sélectionnez la monture, ou la caméra pour un câble ST4."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:439 ekos/guide/guidediagnosis.cpp:766
-#, fuzzy, kde-format
-#| msgid "Set the telescope focal length and aperture"
+#, kde-format
 msgid "Set the guide scope focal length and aperture"
-msgstr "Définir la longueur focale et l'ouverture du télescope"
+msgstr "Définir la longueur focale et l'ouverture de la lunette guide"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:449
-#, fuzzy, kde-format
-#| msgid "Set the camera pixel size"
+#, kde-format
 msgid "Set the guide camera pixel size"
-msgstr "Définir la taille de pixel de la caméra"
+msgstr "Définir la taille de pixel de la caméra de guidage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:461
-#, fuzzy, kde-format
-#| msgid "Check the rotator"
+#, kde-format
 msgid "Check the calibration in PHD2"
-msgstr "Vérifier le rotateur"
+msgstr "Vérifier la calibration dans PHD2"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:464
-#, fuzzy, kde-format
-#| msgid "Flat calibration failed. Brightness calibration is not configured."
+#, kde-format
 msgid "Read the calibration details in PHD2 (its calibration step graph and log)."
-msgstr "Échec de la calibration du flat. La calibration de luminosité n'est pas configurée."
+msgstr "Consultez le détail de la calibration dans PHD2 (son graphique des étapes de calibration et son journal)."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:465
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check that PHD2 found a guide star with a good SNR."
-msgstr "Vérifiez que PHD2 a trouvé une étoile guide avec un bon SNR."
+msgstr "Vérifiez que PHD2 a trouvé une étoile de guidage avec un bon SNR."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:466
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check the camera, the pixel size and the focal length in the PHD2 equipment profile."
-msgstr "Vérifiez la caméra, la taille du pixel et la longueur focale dans le profil d'équipement PHD2."
+msgstr "Vérifiez la caméra, la taille de pixel et la longueur focale dans le profil d'équipement de PHD2."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:490
-#, fuzzy, kde-format
+#, kde-format
 msgid "No star bright enough to guide on was found."
-msgstr "Aucune étoile assez brillante pour guider n'a été trouvée."
+msgstr "Aucune étoile assez brillante pour le guidage n'a été trouvée."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:495
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clouds, dew or a passing obstruction hide the guide star."
-msgstr "Les nuages, la rosée ou une obstruction qui passe cachent l'étoile guide."
+msgstr "Des nuages, de la buée ou un obstacle passager masquent l'étoile de guidage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:497
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check for cable snags, wind and flexure"
-msgstr "Vérifier les glissières de câbles, le vent et la flexion"
+msgstr "Vérifier les câbles, le vent et la flexion"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:498
-#, fuzzy, kde-format
+#, kde-format
 msgid "A sudden jump of the telescope moves the star out of the guide square."
-msgstr "Un saut soudain du télescope déplace l'étoile hors de la place guide."
+msgstr "Un saut brusque du télescope fait sortir l'étoile du carré de guidage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:499
-#, fuzzy, kde-format
-#| msgid "Check that no cable snags or pulls on the telescope."
+#, kde-format
 msgid "Check that no cable snags as the mount tracks."
-msgstr "Vérifiez qu'aucun câble n'accroche ou ne tire sur le télescope."
+msgstr "Vérifiez qu'aucun câble n'accroche pendant le suivi de la monture."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:500
-#, fuzzy, kde-format
-#| msgid "This could cause the telescope to cross the meridian."
+#, kde-format
 msgid "Shield the telescope from the wind."
-msgstr "Ceci pourrait conduire le télescope à traverser le méridien."
+msgstr "Protégez le télescope du vent."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:501
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check that the guide scope and camera are mounted firmly."
-msgstr "Vérifiez que la portée du guide et la caméra sont solidement montées."
+msgstr "Vérifiez que la lunette guide et la caméra sont solidement fixées."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:507
-#, fuzzy, kde-format
-#| msgid "Solver failed after %1 seconds."
+#, kde-format
 msgid "Search for a lost star for %1 seconds"
-msgstr "Le résolveur a échoué après %1 s."
+msgstr "Rechercher une étoile perdue pendant %1 s"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:509
-#, fuzzy, kde-format
+#, kde-format
 msgid "Guide waits longer for a passing cloud before it stops."
-msgstr "Guide attend plus longtemps un nuage qui passe avant qu'il ne s'arrête."
+msgstr "Le module Guidage attend plus longtemps le passage d'un nuage avant de s'arrêter."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:524 ekos/guide/guidediagnosis.cpp:744
-#, fuzzy, kde-format
-#| msgid "Connect the camera"
+#, kde-format
 msgid "Connect the guide camera"
-msgstr "Connecter la caméra"
+msgstr "Connecter la caméra de guidage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:530
-#, fuzzy, kde-format
-#| msgid "Check the camera cable and power"
+#, kde-format
 msgid "Check the guide camera cable and power"
-msgstr "Vérifier le câble et l'alimentation de la caméra"
+msgstr "Vérifier le câble et l'alimentation de la caméra de guidage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:531
-#, fuzzy, kde-format
-#| msgid "The exposure failed %1 times."
+#, kde-format
 msgid "Guide exposures timed out several times."
-msgstr "L'exposition a échoué %1 fois."
+msgstr "Les poses de guidage ont dépassé plusieurs fois le délai imparti."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:532
-#, fuzzy, kde-format
-#| msgid "Failed to reconnect camera after driver restart."
+#, kde-format
 msgid "The guide camera did not come back after a driver restart."
-msgstr "Échec de la reconnexion de la caméra après le redémarrage du pilote."
+msgstr "La caméra de guidage n'est pas revenue après un redémarrage du pilote."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:533
-#, fuzzy, kde-format
-#| msgid "Check the camera USB cable and use a powered hub if the camera shares one."
+#, kde-format
 msgid "Check the guide camera USB cable and use a powered hub if the camera shares one."
-msgstr "Vérifiez le câble USB de la caméra et utilisez un hub alimenté si elle en partage un."
+msgstr "Vérifiez le câble USB de la caméra de guidage et utilisez un hub alimenté si elle en partage un."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:534
-#, fuzzy, kde-format
-#| msgid "Use a shorter exposure."
+#, kde-format
 msgid "Use a shorter or better USB cable."
-msgstr "Utilisez une exposition plus courte."
+msgstr "Utilisez un câble USB plus court ou de meilleure qualité."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:535
-#, fuzzy, kde-format
-#| msgid "Restart camera driver"
+#, kde-format
 msgid "Restart the guide camera driver."
-msgstr "Redémarrer le pilote de la caméra"
+msgstr "Redémarrez le pilote de la caméra de guidage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:544
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check that guiding settles after a dither"
-msgstr "Vérifiez que le guidage s'installe après un dither"
+msgstr "Vérifier que le guidage se stabilise après un décalage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:545
-#, fuzzy, kde-format
+#, kde-format
 msgid "Guiding did not return within the settle limits after the mount was moved for the dither."
-msgstr "Le guidage n'est pas retourné dans les limites de l'installation après que le montage a été déplacé pour le dither."
+msgstr "Le guidage n'est pas revenu dans les limites de stabilisation après le déplacement de la monture pour le décalage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:546
-#, fuzzy, kde-format
-#| msgid "Check the balance of both axes, and that the clutches are tight."
+#, kde-format
 msgid "Check the balance and the backlash of both axes: they slow down the return after a dither."
-msgstr "Vérifiez l'équilibrage des deux axes et le serrage des embrayages."
+msgstr "Vérifiez l'équilibrage et le jeu des deux axes : ils ralentissent le retour après un décalage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:547
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check that guiding was steady before the dither."
-msgstr "Vérifiez que le guidage était stable avant le dither."
+msgstr "Vérifiez que le guidage était stable avant le décalage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:548
-#, fuzzy, kde-format
+#, kde-format
 msgid "Lower the dither distance in the dither options."
-msgstr "Abaissez la distance de dither dans les options de dither."
+msgstr "Réduisez la distance de décalage dans les options de décalage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:554
-#, fuzzy, kde-format
+#, kde-format
 msgid "Allow %1 dither iterations"
-msgstr "Autoriser les itérations de dither %1"
+msgstr "Autoriser %1 itérations de décalage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:555
-#, fuzzy, kde-format
+#, kde-format
 msgid "The dither gets more guide frames to settle."
-msgstr "Le dither obtient plus de cadres de guidage pour s'installer."
+msgstr "Le décalage dispose de plus de poses de guidage pour se stabiliser."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:563
-#, fuzzy, kde-format
+#, kde-format
 msgid "Keep guiding when a dither fails"
-msgstr "Continuez à guider quand une dither échoue"
+msgstr "Poursuivre le guidage en cas d'échec d'un décalage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:564
-#, fuzzy, kde-format
+#, kde-format
 msgid "A failed dither then only costs one frame instead of stopping guiding."
-msgstr "Un dither échoué ne coûte alors qu'un seul cadre au lieu d'arrêter de guider."
+msgstr "Un décalage en échec ne coûte alors qu'une pose au lieu d'arrêter le guidage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:581 ekos/guide/guidediagnosis.cpp:750
-#, fuzzy, kde-format
-#| msgid "The camera %1 is connected."
+#, kde-format
 msgid "The guide camera %1 is connected."
-msgstr "La caméra %1 est connectée."
+msgstr "La caméra de guidage %1 est connectée."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:583
-#, fuzzy, kde-format
-#| msgid "The host disconnected."
+#, kde-format
 msgid "The mount is connected."
-msgstr "L'hôte s'est déconnecté."
+msgstr "La monture est connectée."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:708
-#, fuzzy, kde-format
-#| msgid "Check the Align log"
+#, kde-format
 msgid "Check the Guide log"
-msgstr "Consulter le journal de l'alignement"
+msgstr "Consulter le journal du guidage"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:711
-#, fuzzy, kde-format
-#| msgid "Check the balance of both axes, and that the clutches are tight."
+#, kde-format
 msgid "Check the balance of both axes, the clutches and the cables."
-msgstr "Vérifiez l'équilibrage des deux axes et le serrage des embrayages."
+msgstr "Vérifiez l'équilibrage des deux axes, les embrayages et les câbles."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:712
-#, fuzzy, kde-format
-#| msgid "Enable Alignment Logging in Setup Tab -> Logs to get details on the failure."
+#, kde-format
 msgid "Enable Guide Logging in Setup Tab -> Logs to get details on the failure."
-msgstr "Activez la journalisation Alignement dans l'onglet Configuration -> Messages pour obtenir le détail de l'échec."
+msgstr "Activez la journalisation Guidage dans l'onglet Configuration -> Messages pour obtenir le détail de l'échec."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:761
-#, fuzzy, kde-format
-#| msgid "Filter set to %1."
+#, kde-format
 msgid "Guide pulses go to %1."
-msgstr "Filtre positionné à %1"
+msgstr "Les impulsions de guidage sont envoyées à %1."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:781
-#, fuzzy, kde-format
-#| msgid "Check the gear backlash of the mount."
+#, kde-format
 msgid "Raise the guide rate of the mount"
-msgstr "Vérifiez le jeu des engrenages de la monture."
+msgstr "Augmenter la vitesse de guidage de la monture"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:782
-#, fuzzy, kde-format
+#, kde-format
 msgid "The last calibration measured a guide rate of %1x sidereal: the star barely moves for each pulse."
-msgstr "Le dernier calibrage mesurait un taux de guidage de %1x sidéral: l'étoile bouge à peine pour chaque impulsion."
+msgstr "La dernière calibration a mesuré une vitesse de guidage de %1x la vitesse sidérale : l'étoile bouge à peine à chaque impulsion."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:784
-#, fuzzy, kde-format
-#| msgid "Check the slew limits set in the mount driver or its hand controller."
+#, kde-format
 msgid "Set the guide rate to 0.5x sidereal in the mount driver or hand controller."
-msgstr "Vérifiez les limites de pointage définies dans le pilote de la monture ou sa raquette."
+msgstr "Réglez la vitesse de guidage à 0,5x la vitesse sidérale dans le pilote de la monture ou la raquette."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:785
-#, fuzzy, kde-format
-#| msgid "Calibrating"
+#, kde-format
 msgid "Calibrate again."
-msgstr "Calibrage en cours"
+msgstr "Refaites la calibration."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:790
-#, fuzzy, kde-format
+#, kde-format
 msgid "The last calibration measured a guide rate of %1x sidereal."
-msgstr "Le dernier étalonnage a mesuré un taux de guidage de %1x sidéral."
+msgstr "La dernière calibration a mesuré une vitesse de guidage de %1x la vitesse sidérale."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:817
-#, fuzzy, kde-format
-#| msgid "Align looks ready"
+#, kde-format
 msgid "Guide looks ready"
-msgstr "L'alignement semble prêt"
+msgstr "Le guidage semble prêt"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:818
-#, fuzzy, kde-format
-#| msgid "No problems were found in the Align setup."
+#, kde-format
 msgid "No problems were found in the Guide setup."
-msgstr "Aucun problème n'a été trouvé dans la configuration de l'alignement."
+msgstr "Aucun problème n'a été trouvé dans la configuration du guidage."
 
 #. +> trunk5
 #: ekos/guide/guidedriftgraph.cpp:78
