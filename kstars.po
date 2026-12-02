@@ -23830,7 +23830,7 @@ msgstr "Mise à jour des résultats de l'Assistant de mise au point : %1"
 #: ekos/focus/focusadvisor.ui:14
 #, kde-format
 msgid "Focus Advisor"
-msgstr "Assistant pour la mise au point"
+msgstr "Assistant de mise au point"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, focusAdvUpdateParams)
 #. +> trunk5
@@ -24453,257 +24453,237 @@ msgstr "Redémarrez le pilote du moteur de mise au point s'il ne bouge toujours 
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:521
-#, fuzzy, kde-format
-#| msgid "Autofocus request [%1] optimized out."
+#, kde-format
 msgid "A focus exposure of %1 seconds timed out."
-msgstr "La requête de mise au point automatique [%1] a été supprimée lors de l'optimisation."
+msgstr "Une pose de mise au point de %1 s a dépassé le délai imparti."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:525
-#, fuzzy, kde-format
-#| msgid "Take a test exposure from the Capture module."
+#, kde-format
 msgid "Take a test exposure from the Capture module, and restart the camera driver if it fails."
-msgstr "Faites une exposition de test depuis le module Acquisition."
+msgstr "Faites une pose de test depuis le module Acquisition et redémarrez le pilote de la caméra en cas d'échec."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:538
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check that the filter selected for focus exists in the filter wheel."
-msgstr "Vérifiez que le filtre sélectionné pour le focus existe dans la roue du filtre."
+msgstr "Vérifiez que le filtre choisi pour la mise au point existe dans la roue à filtres."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:586
-#, fuzzy, kde-format
-#| msgid "The image is good: %1 round stars with a median HFR of %2 pixels."
+#, kde-format
 msgid "The frame has %1 round stars with a median HFR of %2 pixels."
-msgstr "L'image est bonne : %1 étoiles rondes avec un HFR médian de %2 pixels."
+msgstr "La pose contient %1 étoiles rondes, avec un HFR médian de %2 pixels."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:594
-#, fuzzy, kde-format
-#| msgid "Only %1 stars were found in the failed frame."
+#, kde-format
 msgid "Only %1 stars were found in the focus frame."
-msgstr "Seules %1 étoiles ont été trouvées dans la pose en échec."
+msgstr "Seules %1 étoiles ont été trouvées dans la pose de mise au point."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:596
-#, fuzzy, kde-format
-#| msgid "Check that the dust cap or cover is open."
+#, kde-format
 msgid "Check that the dust cap is open."
-msgstr "Vérifiez que le capuchon antipoussière ou le couvercle est ouvert."
+msgstr "Vérifiez que le capuchon antipoussière est ouvert."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:598 ekos/focus/focusdiagnosis.cpp:683
-#, fuzzy, kde-format
-#| msgid "Check that the dust cap or cover is open."
+#, kde-format
 msgid "Check that the dust cap or cover is off."
-msgstr "Vérifiez que le capuchon antipoussière ou le couvercle est ouvert."
+msgstr "Vérifiez que le capuchon antipoussière ou le couvercle est retiré."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:600
-#, fuzzy, kde-format
-#| msgid "Set the telescope focal length and aperture"
+#, kde-format
 msgid "Point the telescope at an area with more stars."
-msgstr "Définir la longueur focale et l'ouverture du télescope"
+msgstr "Pointez le télescope vers une zone plus riche en étoiles."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:610
-#, fuzzy, kde-format
-#| msgid "The stars are rings, darker in the middle, as stars are when the telescope is out of focus. Their median HFR is %1 pixels."
+#, kde-format
 msgid "The stars are rings, as stars are far from focus. Their median HFR is %1 pixels."
-msgstr "Les étoiles sont des anneaux plus sombres au centre, comme lorsque le télescope n'est pas au point. Leur HFR médian est de %1 pixels."
+msgstr "Les étoiles forment des anneaux, comme loin du point. Leur HFR médian est de %1 pixels."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:612
-#, fuzzy, kde-format
-#| msgid "The stars are flat discs without a bright core, as stars are when the telescope is out of focus. Their median HFR is %1 pixels."
+#, kde-format
 msgid "The stars are flat discs, as stars are far from focus. Their median HFR is %1 pixels."
-msgstr "Les étoiles sont des disques plats sans cœur brillant, comme lorsque le télescope n'est pas au point. Leur HFR médian est de %1 pixels."
+msgstr "Les étoiles forment des disques plats, comme loin du point. Leur HFR médian est de %1 pixels."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:620
-#, fuzzy, kde-format
-#| msgid "Donut Buster"
+#, kde-format
 msgid "Turn on Donut Buster"
-msgstr "Donut Buster"
+msgstr "Activer Donut Buster"
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:621
-#, fuzzy, kde-format
+#, kde-format
 msgid "Donut Buster measures defocused stars that look like rings."
-msgstr "Donut Buster mesure les étoiles déconcentrées qui ressemblent à des anneaux."
+msgstr "Donut Buster mesure les étoiles défocalisées en forme d'anneau."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:668
-#, fuzzy, kde-format
-#| msgid "Only %1 stars were found in a %2 second exposure."
+#, kde-format
 msgid "No stars were detected in a %1 second exposure."
-msgstr "Seules %1 étoiles ont été trouvées dans une exposition de %2 s."
+msgstr "Aucune étoile n'a été détectée dans une pose de %1 s."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:682
-#, fuzzy, kde-format
-#| msgid "Only %1 stars were found in the failed frame."
+#, kde-format
 msgid "No stars were found in the focus frame."
-msgstr "Seules %1 étoiles ont été trouvées dans la pose en échec."
+msgstr "Aucune étoile n'a été trouvée dans la pose de mise au point."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:685
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check that the focuser is not far from focus: stars far from focus are too faint to detect."
-msgstr "Vérifiez que le focuser n'est pas loin de focus: les étoiles loin de focus sont trop faibles pour détecter."
+msgstr "Vérifiez que le moteur de mise au point n'est pas loin du point : loin du point, les étoiles sont trop faibles pour être détectées."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:706
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check the focuser for slip and backlash"
-msgstr "Vérifiez le focuser pour le glissement et le retour"
+msgstr "Rechercher un glissement ou du jeu sur le porte-oculaire"
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:707
-#, fuzzy, kde-format
+#, kde-format
 msgid "A focuser that slips under the weight of the camera, or has backlash, does not reach the positions autofocus asks for."
-msgstr "Un focuser qui glisse sous le poids de l'appareil photo, ou qui a un clash arrière, n'a pas atteint les positions autofocus demande."
+msgstr "Un porte-oculaire qui glisse sous le poids de la caméra, ou qui a du jeu, n'atteint pas les positions demandées par la mise au point automatique."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:708
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tighten the focuser tension or lock screw, so it holds the weight of the camera."
-msgstr "Resserrer la tension du focuser ou la vis de verrouillage, de sorte qu'il tient le poids de la caméra."
+msgstr "Resserrez la tension ou la vis de blocage du porte-oculaire pour qu'il tienne le poids de la caméra."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:709
-#, fuzzy, kde-format
+#, kde-format
 msgid "Measure the backlash and set it in the focuser driver or the Focus mechanics settings. Focus Advisor finds a value."
-msgstr "Mesurez le backlash et réglez-le dans le pilote de focuser ou dans les réglages de la mécanique Focus. Focus Advisor trouve une valeur."
+msgstr "Mesurez le jeu et réglez-le dans le pilote du moteur de mise au point ou dans les réglages « Mécanique » de la mise au point. L'assistant de mise au point en trouve une valeur."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:710
-#, fuzzy, kde-format
-#| msgid "Check that no cable snags or pulls on the telescope."
+#, kde-format
 msgid "Check that no cable drags on the focuser or the camera."
-msgstr "Vérifiez qu'aucun câble n'accroche ou ne tire sur le télescope."
+msgstr "Vérifiez qu'aucun câble ne tire sur le porte-oculaire ou la caméra."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:724
-#, fuzzy, kde-format
+#, kde-format
 msgid "Autofocus may move at most %1 steps, and the focuser can move from %2 to %3."
-msgstr "Autofocus peut se déplacer à tout le plus des étapes %1, et le focuser peut se déplacer de %2 à %3."
+msgstr "La mise au point automatique peut se déplacer d'au plus %1 pas, et le moteur de mise au point peut aller de %2 à %3."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:732
-#, fuzzy, kde-format
+#, kde-format
 msgid "Autofocus started at %1 and needed to move past the limit."
-msgstr "Autofocus a démarré à %1 et devait passer la limite."
+msgstr "La mise au point automatique a démarré à %1 et aurait dû dépasser la limite."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:739
-#, fuzzy, kde-format
+#, kde-format
 msgid "Autofocus took too many steps: it likely started far from focus."
-msgstr "Autofocus a pris trop de mesures : il a probablement commencé loin de se concentrer."
+msgstr "La mise au point automatique a fait trop d'étapes : elle a sans doute démarré loin du point."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:747
-#, fuzzy, kde-format
+#, kde-format
 msgid "Steps of %1 do not change the star size enough to measure."
-msgstr "Les étapes de %1 ne changent pas suffisamment la taille de l'étoile pour mesurer."
+msgstr "Des pas de %1 ne font pas assez varier la taille des étoiles pour la mesurer."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:759
-#, fuzzy, kde-format
+#, kde-format
 msgid "Larger steps change the star size more than the noise of the measurements."
-msgstr "Les grandes marches changent la taille de l'étoile plus que le bruit des mesures."
+msgstr "Des pas plus grands font varier la taille des étoiles au-delà du bruit des mesures."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:762 ekos/focus/focusdiagnosis.cpp:770
-#, fuzzy, kde-format
+#, kde-format
 msgid "A longer exposure averages the seeing and gives steadier measurements."
-msgstr "Une exposition plus longue permet de voir en moyenne et de mesurer de façon plus stable."
+msgstr "Une pose plus longue lisse la turbulence et donne des mesures plus stables."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:763 ekos/focus/focusdiagnosis.cpp:767
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clouds, poor seeing or wind make the measurements scatter."
-msgstr "Les nuages, les mauvaises visions ou le vent dispersent les mesures."
+msgstr "Les nuages, une forte turbulence ou le vent dispersent les mesures."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:806
-#, fuzzy, kde-format
+#, kde-format
 msgid "The stars got smaller toward %1, the lowest position measured: focus lies below it."
-msgstr "Les étoiles sont devenues plus petites vers %1, la position la plus basse mesurée: la concentration se trouve en dessous."
+msgstr "Les étoiles rapetissaient vers %1, la position la plus basse mesurée : le point se trouve en dessous."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:808
-#, fuzzy, kde-format
+#, kde-format
 msgid "The stars got smaller toward %1, the highest position measured: focus lies above it."
-msgstr "Les étoiles ont été plus petites vers %1, la position la plus élevée mesurée: la concentration est au-dessus."
+msgstr "Les étoiles rapetissaient vers %1, la position la plus haute mesurée : le point se trouve au-dessus."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:811
-#, fuzzy, kde-format
+#, kde-format
 msgid "The run stayed too far from focus to tell which way focus lies."
-msgstr "La course est restée trop loin de se concentrer pour dire de quelle façon se concentre."
+msgstr "La série est restée trop loin du point pour savoir de quel côté il se trouve."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:816
-#, fuzzy, kde-format
+#, kde-format
 msgid "Steps of %1 barely change the star size this far from focus: larger steps reach focus sooner."
-msgstr "Les étapes de %1 changent à peine la taille de l'étoile si loin de se concentrer: les étapes plus grandes atteignent se concentrer plus tôt."
+msgstr "Si loin du point, des pas de %1 font à peine varier la taille des étoiles : des pas plus grands atteignent le point plus vite."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:829
-#, fuzzy, kde-format
-#| msgid "The camera driver is not connected."
+#, kde-format
 msgid "The camera and the focuser are connected."
-msgstr "Le pilote de la caméra n'est pas connecté."
+msgstr "La caméra et le moteur de mise au point sont connectés."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:831
-#, fuzzy, kde-format
-#| msgid "Delete focus frames?"
+#, kde-format
 msgid "The focus frame has stars."
-msgstr "Supprimer les poses de la mise au point ?"
+msgstr "La pose de mise au point contient des étoiles."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:1168
-#, fuzzy, kde-format
-#| msgid "Check the Align log"
+#, kde-format
 msgid "Check the Focus log"
-msgstr "Consulter le journal de l'alignement"
+msgstr "Consulter le journal de la mise au point"
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:1171
-#, fuzzy, kde-format
+#, kde-format
 msgid "Check that the focus frame shows stars, and that they get smaller and larger as the focuser moves."
-msgstr "Vérifiez que le cadre de mise au point montre les étoiles, et qu'elles deviennent plus petites et plus grandes à mesure que le focuser se déplace."
+msgstr "Vérifiez que la pose de mise au point montre des étoiles et qu'elles rapetissent et grossissent quand le moteur de mise au point se déplace."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:1172
-#, fuzzy, kde-format
-#| msgid "Enable Alignment Logging in Setup Tab -> Logs to get details on the failure."
+#, kde-format
 msgid "Enable Focus Logging in Setup Tab -> Logs to get details on the failure."
-msgstr "Activez la journalisation Alignement dans l'onglet Configuration -> Messages pour obtenir le détail de l'échec."
+msgstr "Activez la journalisation Mise au point dans l'onglet Configuration -> Messages pour obtenir le détail de l'échec."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:1202
-#, fuzzy, kde-format
-#| msgid "The camera %1 is connected."
+#, kde-format
 msgid "The focuser %1 is connected."
-msgstr "La caméra %1 est connectée."
+msgstr "Le moteur de mise au point %1 est connecté."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:1226
-#, fuzzy, kde-format
-#| msgid "Align looks ready"
+#, kde-format
 msgid "Focus looks ready"
-msgstr "L'alignement semble prêt"
+msgstr "La mise au point semble prête"
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:1227
-#, fuzzy, kde-format
-#| msgid "No problems were found in the Align setup."
+#, kde-format
 msgid "No problems were found in the Focus setup."
-msgstr "Aucun problème n'a été trouvé dans la configuration de l'alignement."
+msgstr "Aucun problème n'a été trouvé dans la configuration de la mise au point."
 
 #. i18n: ectx: property (text), widget (QTableWidget, tableWidget)
 #. +> trunk5
