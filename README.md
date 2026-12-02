@@ -186,6 +186,17 @@ Outils complémentaires pour une passe ponctuelle plus poussée :
 * Target ADU -> ADU cible
 * Field derotation -> Dérotation de champ
 * Trail (étoiles) -> Traînée ; to trail -> filer
+* Focuser -> Moteur de mise au point ; porte-oculaire quand la phrase parle de
+  la mécanique (glissement, vis de blocage, câble qui tire)
+* Focus Advisor -> Assistant de mise au point
+* Autofocus run -> Série ; focuser steps -> pas ; in focus -> au point
+* Guide square -> Carré de guidage (le libellé de réglage `Box:` reste « Boîte »)
+* Guide star -> Étoile de guidage ; guide scope -> Lunette guide
+* Guide rate -> Vitesse de guidage (le libellé INDI `Guiding Rate` reste
+  « Taux de guidage »)
+* Settle (décalage) -> Stabilisation ; seeing -> Turbulence
+* AF Overscan -> Sur-balayage ; Maximum travel -> Trajet maximal
+* RA -> AD (DEC inchangé), y compris pour l'argument « %1 is RA or DEC »
 
 ## Historique
 
@@ -263,3 +274,12 @@ Outils complémentaires pour une passe ponctuelle plus poussée :
   corrections locales de 2025 (astrophotographe, d'INDI, tiret cadratin)
   n'avaient jamais été livrées : reportées. MR !8 :
   https://invent.kde.org/localization/l10n-fr/-/merge_requests/8
+* 2026-12-02 : fusion du POT du 2026-11-23 (288 fuzzy pré-remplis par
+  l'outillage KDE, tous retraduits : diagnostics d'échec de la mise au point
+  automatique, du guidage interne et PHD2, de l'alignement et du suivi).
+  « Focus Advisor » harmonisé en « Assistant de mise au point » (titre de la
+  fenêtre) ; deux infobulles `kstars.kcfg` du carré de guidage corrigées.
+  Après coup : les scripts de lots mettaient une espace normale au lieu de
+  l'insécable (repéré par pology) ; corrigé et relancé. Doc : rien à traduire.
+  Branche `kstars-2026-12-02`, MR !29 :
+  https://invent.kde.org/localization/l10n-fr/-/merge_requests/29
