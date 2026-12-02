@@ -8000,7 +8000,7 @@ msgstr "Erreur : la monture est parquée. Déparquez-la ou sélectionnez « Ri
 #: ekos/align/align_solver.cpp:138
 #, kde-format
 msgid "Warning: the mount is not tracking. Stars trail in long exposures, and the mount drifts away from the solved position."
-msgstr "Avertissement : la monture ne suit pas. Les étoiles filent en pose longue et la monture s'écarte de la position résolue."
+msgstr "Avertissement : la monture ne suit pas. Les étoiles filent en pose longue et la monture s'écarte de la position résolue."
 
 #. +> trunk5
 #: ekos/align/align_solver.cpp:144
@@ -8043,7 +8043,7 @@ msgstr "Impossible de faire une acquisition pendant une mise au point. Nouvel es
 #: ekos/align/align_solver.cpp:212
 #, kde-format
 msgid "Error: the focus module is still busy after %1 minutes."
-msgstr "Erreur : le module Mise au point est toujours occupé après %1 minutes."
+msgstr "Erreur : le module Mise au point est toujours occupé après %1 minutes."
 
 #. +> trunk5
 #: ekos/align/align_solver.cpp:222
@@ -8055,7 +8055,7 @@ msgstr "Impossible de faire une acquisition pendant qu'une exposition de la cam�
 #: ekos/align/align_solver.cpp:234
 #, kde-format
 msgid "Error: dome %1 is still moving after %2 seconds."
-msgstr "Erreur : le dôme %1 est toujours en mouvement après %2 s."
+msgstr "Erreur : le dôme %1 est toujours en mouvement après %2 s."
 
 #. +> trunk5
 #: ekos/align/align_solver.cpp:251
@@ -8073,7 +8073,7 @@ msgstr "Impossible de faire une acquisition pendant que le rotateur est occupé.
 #: ekos/align/align_solver.cpp:271
 #, kde-format
 msgid "Error: rotator %1 is still turning after %2 seconds."
-msgstr "Erreur : le rotateur %1 tourne toujours après %2 s."
+msgstr "Erreur : le rotateur %1 tourne toujours après %2 s."
 
 #. +> trunk5
 #: ekos/align/align_solver.cpp:293
@@ -9459,7 +9459,7 @@ msgstr "Vérifier le suivi de la monture"
 #: ekos/align/aligndiagnosis.cpp:1002
 #, kde-format
 msgid "The stars trailed %1 pixels, as far as they drift in %2 seconds without tracking, although the mount reports tracking."
-msgstr "Les étoiles ont filé sur %1 pixels, soit la dérive observée en %2 s sans suivi, alors que la monture signale qu'elle suit."
+msgstr "Les étoiles ont filé sur %1 pixels, soit la dérive observée en %2 s sans suivi, alors que la monture signale qu'elle suit."
 
 #. +> trunk5
 #: ekos/align/aligndiagnosis.cpp:1004 ekos/focus/focusdiagnosis.cpp:632
@@ -9472,7 +9472,7 @@ msgstr "Toutes les étoiles ont filé sur %1 pixels dans la même direction."
 #: ekos/align/aligndiagnosis.cpp:1009
 #, kde-format
 msgid "Check that the RA clutch is locked: a slipping clutch leaves the telescope still while the motor tracks."
-msgstr "Vérifiez que l'embrayage AD est serré : s'il patine, le télescope reste immobile pendant que le moteur suit."
+msgstr "Vérifiez que l'embrayage AD est serré : s'il patine, le télescope reste immobile pendant que le moteur suit."
 
 #. +> trunk5
 #: ekos/align/aligndiagnosis.cpp:1011 ekos/focus/focusdiagnosis.cpp:633
@@ -23416,7 +23416,7 @@ msgstr "Effacer"
 #: ekos/focus/focus_diagnosis.cpp:180
 #, kde-format
 msgid "Autofocus never reached focus: the smallest stars had an HFR of %1, %2 times the %3 of recent good runs, and the run had no V."
-msgstr "La mise au point automatique n'a jamais atteint le point : les plus petites étoiles avaient un HFR de %1, soit %2 fois les %3 des dernières mises au point réussies, et la série n'a pas formé de V."
+msgstr "La mise au point automatique n'a jamais atteint le point : les plus petites étoiles avaient un HFR de %1, soit %2 fois les %3 des dernières mises au point réussies, et la série n'a pas formé de V."
 
 #. +> trunk5
 #: ekos/focus/focus_diagnosis.cpp:183
@@ -23975,19 +23975,19 @@ msgstr "Le moteur de mise au point %1 est déconnecté."
 #: ekos/focus/focusdiagnosis.cpp:153
 #, kde-format
 msgid "Raise the step size to %1 ms"
-msgstr "Porter la taille de pas à %1 ms"
+msgstr "Porter la taille de pas à %1 ms"
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:154
 #, kde-format
 msgid "The focuser moves by time, and a step of %1 ms is too short to move it."
-msgstr "Le moteur de mise au point se déplace par durée, et un pas de %1 ms est trop court pour le faire bouger."
+msgstr "Le moteur de mise au point se déplace par durée, et un pas de %1 ms est trop court pour le faire bouger."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:163
 #, kde-format
 msgid "Raise the Focus exposure to %1 seconds"
-msgstr "Porter l'exposition de la mise au point à %1 s"
+msgstr "Porter l'exposition de la mise au point à %1 s"
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:182
@@ -24053,13 +24053,13 @@ msgstr "La dernière mise au point automatique réussie avec le filtre %1 s'est 
 #: ekos/focus/focusdiagnosis.cpp:239
 #, kde-format
 msgid "It was %1 °C then."
-msgstr "Il faisait alors %1 °C."
+msgstr "Il faisait alors %1 °C."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:241
 #, kde-format
 msgid "The Adaptive Focus settings of the filter move it by %1 steps for the change of temperature and altitude since: focus should be near %2 now."
-msgstr "Les réglages de mise au point adaptative du filtre la décalent de %1 pas pour tenir compte de l'évolution de la température et de l'altitude depuis : la mise au point devrait maintenant se trouver vers %2."
+msgstr "Les réglages de mise au point adaptative du filtre la décalent de %1 pas pour tenir compte de l'évolution de la température et de l'altitude depuis : la mise au point devrait maintenant se trouver vers %2."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:245
@@ -24077,19 +24077,19 @@ msgstr "Ne corriger le jeu du moteur de mise au point qu'une seule fois"
 #: ekos/focus/focusdiagnosis.cpp:263
 #, kde-format
 msgid "The focuser driver corrects %1 steps of backlash, and AF Overscan adds %2 steps: the backlash is corrected twice."
-msgstr "Le pilote du moteur de mise au point corrige %1 pas de jeu et le sur-balayage en ajoute %2 : le jeu est corrigé deux fois."
+msgstr "Le pilote du moteur de mise au point corrige %1 pas de jeu et le sur-balayage en ajoute %2 : le jeu est corrigé deux fois."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:265
 #, kde-format
 msgid "Keep one of the two: set the driver backlash to 0 and keep AF Overscan, or set AF Overscan to 0 and keep the driver backlash."
-msgstr "Gardez l'un des deux : réglez le jeu du pilote à 0 et gardez le sur-balayage, ou réglez le sur-balayage à 0 et gardez le jeu du pilote."
+msgstr "Gardez l'un des deux : réglez le jeu du pilote à 0 et gardez le sur-balayage, ou réglez le sur-balayage à 0 et gardez le jeu du pilote."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:267
 #, kde-format
 msgid "Both are in the Focus mechanics settings."
-msgstr "Les deux se trouvent dans les réglages « Mécanique » de la mise au point."
+msgstr "Les deux se trouvent dans les réglages « Mécanique » de la mise au point."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:283 ekos/focus/focusdiagnosis.cpp:723
@@ -24101,7 +24101,7 @@ msgstr "Porter le trajet maximal à %1 pas"
 #: ekos/focus/focusdiagnosis.cpp:284
 #, kde-format
 msgid "A run of %1 steps out with steps of %2 needs %3 steps of travel, but the maximum travel is %4: the run is cut short."
-msgstr "Une série de %1 pas vers l'extérieur, par pas de %2, demande un trajet de %3 pas, mais le trajet maximal est de %4 : la série est écourtée."
+msgstr "Une série de %1 pas vers l'extérieur, par pas de %2, demande un trajet de %3 pas, mais le trajet maximal est de %4 : la série est écourtée."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:304
@@ -24233,7 +24233,7 @@ msgstr "La mise au point automatique a fait sans cesse des allers-retours autour
 #: ekos/focus/focusdiagnosis.cpp:358
 #, kde-format
 msgid "The tolerance is not valid"
-msgstr "La tolérance n'est pas valide"
+msgstr "La tolérance n'est pas valable"
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:359
@@ -24455,7 +24455,7 @@ msgstr "Redémarrez le pilote du moteur de mise au point s'il ne bouge toujours 
 #: ekos/focus/focusdiagnosis.cpp:521
 #, kde-format
 msgid "A focus exposure of %1 seconds timed out."
-msgstr "Une pose de mise au point de %1 s a dépassé le délai imparti."
+msgstr "Une pose de mise au point de %1 s a dépassé le délai imparti."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:525
@@ -24527,7 +24527,7 @@ msgstr "Donut Buster mesure les étoiles défocalisées en forme d'anneau."
 #: ekos/focus/focusdiagnosis.cpp:668
 #, kde-format
 msgid "No stars were detected in a %1 second exposure."
-msgstr "Aucune étoile n'a été détectée dans une pose de %1 s."
+msgstr "Aucune étoile n'a été détectée dans une pose de %1 s."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:682
@@ -24539,7 +24539,7 @@ msgstr "Aucune étoile n'a été trouvée dans la pose de mise au point."
 #: ekos/focus/focusdiagnosis.cpp:685
 #, kde-format
 msgid "Check that the focuser is not far from focus: stars far from focus are too faint to detect."
-msgstr "Vérifiez que le moteur de mise au point n'est pas loin du point : loin du point, les étoiles sont trop faibles pour être détectées."
+msgstr "Vérifiez que le moteur de mise au point n'est pas loin du point : loin du point, les étoiles sont trop faibles pour être détectées."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:706
@@ -24563,7 +24563,7 @@ msgstr "Resserrez la tension ou la vis de blocage du porte-oculaire pour qu'il t
 #: ekos/focus/focusdiagnosis.cpp:709
 #, kde-format
 msgid "Measure the backlash and set it in the focuser driver or the Focus mechanics settings. Focus Advisor finds a value."
-msgstr "Mesurez le jeu et réglez-le dans le pilote du moteur de mise au point ou dans les réglages « Mécanique » de la mise au point. L'assistant de mise au point en trouve une valeur."
+msgstr "Mesurez le jeu et réglez-le dans le pilote du moteur de mise au point ou dans les réglages « Mécanique » de la mise au point. L'assistant de mise au point en trouve une valeur."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:710
@@ -24587,7 +24587,7 @@ msgstr "La mise au point automatique a démarré à %1 et aurait dû dépasser l
 #: ekos/focus/focusdiagnosis.cpp:739
 #, kde-format
 msgid "Autofocus took too many steps: it likely started far from focus."
-msgstr "La mise au point automatique a fait trop d'étapes : elle a sans doute démarré loin du point."
+msgstr "La mise au point automatique a fait trop d'étapes : elle a sans doute démarré loin du point."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:747
@@ -24617,13 +24617,13 @@ msgstr "Les nuages, une forte turbulence ou le vent dispersent les mesures."
 #: ekos/focus/focusdiagnosis.cpp:806
 #, kde-format
 msgid "The stars got smaller toward %1, the lowest position measured: focus lies below it."
-msgstr "Les étoiles rapetissaient vers %1, la position la plus basse mesurée : le point se trouve en dessous."
+msgstr "Les étoiles rapetissaient vers %1, la position la plus basse mesurée : le point se trouve en dessous."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:808
 #, kde-format
 msgid "The stars got smaller toward %1, the highest position measured: focus lies above it."
-msgstr "Les étoiles rapetissaient vers %1, la position la plus haute mesurée : le point se trouve au-dessus."
+msgstr "Les étoiles rapetissaient vers %1, la position la plus haute mesurée : le point se trouve au-dessus."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:811
@@ -24635,7 +24635,7 @@ msgstr "La série est restée trop loin du point pour savoir de quel côté il s
 #: ekos/focus/focusdiagnosis.cpp:816
 #, kde-format
 msgid "Steps of %1 barely change the star size this far from focus: larger steps reach focus sooner."
-msgstr "Si loin du point, des pas de %1 font à peine varier la taille des étoiles : des pas plus grands atteignent le point plus vite."
+msgstr "Si loin du point, des pas de %1 font à peine varier la taille des étoiles : des pas plus grands atteignent le point plus vite."
 
 #. +> trunk5
 #: ekos/focus/focusdiagnosis.cpp:829
@@ -26663,7 +26663,7 @@ msgstr "Échec pour définir l'intervalle de décalage."
 #: ekos/guide/externalguide/phd2.cpp:116
 #, kde-format
 msgid "Calibration did not finish within %1 seconds."
-msgstr "La calibration ne s'est pas terminée en %1 s."
+msgstr "La calibration ne s'est pas terminée en %1 s."
 
 #. +> trunk5
 #: ekos/guide/externalguide/phd2.cpp:137
@@ -27919,7 +27919,7 @@ msgstr "Le carré de guidage est déjà à sa taille maximale."
 #, kde-format
 msgctxt "%3 is RA or DEC"
 msgid "Pulses of %1 ms moved the star only %2 pixels in %3."
-msgstr "Des impulsions de %1 ms n'ont déplacé l'étoile que de %2 pixels en %3."
+msgstr "Des impulsions de %1 ms n'ont déplacé l'étoile que de %2 pixels en %3."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:71
@@ -27932,7 +27932,7 @@ msgstr "L'étoile a à peine bougé pendant les impulsions de la monture en %1."
 #: ekos/guide/guidediagnosis.cpp:78
 #, kde-format
 msgid "Check the mount power supply: a low voltage weakens the motors."
-msgstr "Vérifiez l'alimentation de la monture : une tension trop basse affaiblit les moteurs."
+msgstr "Vérifiez l'alimentation de la monture : une tension trop basse affaiblit les moteurs."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:79
@@ -27944,13 +27944,13 @@ msgstr "Vérifiez qu'aucun câble ne frotte ou n'accroche quand la monture se d�
 #: ekos/guide/guidediagnosis.cpp:81
 #, kde-format
 msgid "The pulses go through the camera %1: check the ST4 cable between the camera and the mount."
-msgstr "Les impulsions passent par la caméra %1 : vérifiez le câble ST4 entre la caméra et la monture."
+msgstr "Les impulsions passent par la caméra %1 : vérifiez le câble ST4 entre la caméra et la monture."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:83
 #, kde-format
 msgid "Check the guide rate in the mount driver or hand controller: 0.5x sidereal is typical."
-msgstr "Vérifiez la vitesse de guidage dans le pilote de la monture ou la raquette : 0,5x la vitesse sidérale est une valeur courante."
+msgstr "Vérifiez la vitesse de guidage dans le pilote de la monture ou la raquette : 0,5x la vitesse sidérale est une valeur courante."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:89
@@ -27962,7 +27962,7 @@ msgstr "Vérifier l'axe AD de la monture"
 #: ekos/guide/guidediagnosis.cpp:91
 #, kde-format
 msgid "Check the RA balance: make it slightly east-heavy so the gears stay engaged."
-msgstr "Vérifiez l'équilibrage en AD : chargez légèrement le côté est pour que les engrenages restent en prise."
+msgstr "Vérifiez l'équilibrage en AD : chargez légèrement le côté est pour que les engrenages restent en prise."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:92
@@ -27992,7 +27992,7 @@ msgstr "Vérifiez que l'embrayage DEC est serré."
 #: ekos/guide/guidediagnosis.cpp:104
 #, kde-format
 msgid "Check the DEC backlash: a large backlash takes up the pulses before the telescope moves."
-msgstr "Vérifiez le jeu en DEC : un jeu important absorbe les impulsions avant que le télescope ne bouge."
+msgstr "Vérifiez le jeu en DEC : un jeu important absorbe les impulsions avant que le télescope ne bouge."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:113
@@ -28038,7 +28038,7 @@ msgstr "Vérifiez qu'aucun câble ne tire sur le télescope."
 #: ekos/guide/guidediagnosis.cpp:128
 #, kde-format
 msgid "Raise the calibration pulse to %1 ms"
-msgstr "Porter l'impulsion de calibration à %1 ms"
+msgstr "Porter l'impulsion de calibration à %1 ms"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:129
@@ -28080,13 +28080,13 @@ msgstr "Vérifiez l'étoile et son SNR dans PHD2."
 #: ekos/guide/guidediagnosis.cpp:151
 #, kde-format
 msgid "Raise the guide exposure to %1 seconds"
-msgstr "Porter l'exposition du guidage à %1 s"
+msgstr "Porter l'exposition du guidage à %1 s"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:153
 #, kde-format
 msgid "A %1 second exposure may be too short to show a bright enough guide star."
-msgstr "Une exposition de %1 s est peut-être trop courte pour faire apparaître une étoile de guidage assez brillante."
+msgstr "Une exposition de %1 s est peut-être trop courte pour faire apparaître une étoile de guidage assez brillante."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:161
@@ -28218,7 +28218,7 @@ msgstr "L'étoile de guidage a été perdue"
 #: ekos/guide/guidediagnosis.cpp:218
 #, kde-format
 msgid "The guide star disappeared while guiding and was not found again in %1 seconds."
-msgstr "L'étoile de guidage a disparu pendant le guidage et n'a pas été retrouvée en %1 s."
+msgstr "L'étoile de guidage a disparu pendant le guidage et n'a pas été retrouvée en %1 s."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:222
@@ -28272,7 +28272,7 @@ msgstr "PHD2 a signalé l'échec de la calibration."
 #: ekos/guide/guidediagnosis.cpp:236 ekos/guide/guidediagnosis.cpp:462
 #, kde-format
 msgid "PHD2 reported: %1"
-msgstr "PHD2 a signalé : %1"
+msgstr "PHD2 a signalé : %1"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:239
@@ -28314,7 +28314,7 @@ msgstr "Carré de guidage"
 #: ekos/guide/guidediagnosis.cpp:297
 #, kde-format
 msgid "Image: the guide frame was not measured."
-msgstr "Image : la pose de guidage n'a pas été mesurée."
+msgstr "Image : la pose de guidage n'a pas été mesurée."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:305
@@ -28374,7 +28374,7 @@ msgstr "La calibration rattrape alors le jeu en DEC avant de mesurer."
 #: ekos/guide/guidediagnosis.cpp:408
 #, kde-format
 msgid "Lower the calibration pulse to %1 ms"
-msgstr "Réduire l'impulsion de calibration à %1 ms"
+msgstr "Réduire l'impulsion de calibration à %1 ms"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:409
@@ -28404,7 +28404,7 @@ msgstr "Choisir la destination des impulsions de guidage"
 #: ekos/guide/guidediagnosis.cpp:432 ekos/guide/guidediagnosis.cpp:756
 #, kde-format
 msgid "The guide optical train has no Guide Via device: select the mount, or the camera for an ST4 cable."
-msgstr "Le train optique du guidage n'a pas de périphérique « Guider via » : sélectionnez la monture, ou la caméra pour un câble ST4."
+msgstr "Le train optique du guidage n'a pas de périphérique « Guider via » : sélectionnez la monture, ou la caméra pour un câble ST4."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:439 ekos/guide/guidediagnosis.cpp:766
@@ -28488,7 +28488,7 @@ msgstr "Vérifiez que la lunette guide et la caméra sont solidement fixées."
 #: ekos/guide/guidediagnosis.cpp:507
 #, kde-format
 msgid "Search for a lost star for %1 seconds"
-msgstr "Rechercher une étoile perdue pendant %1 s"
+msgstr "Rechercher une étoile perdue pendant %1 s"
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:509
@@ -28554,7 +28554,7 @@ msgstr "Le guidage n'est pas revenu dans les limites de stabilisation après le 
 #: ekos/guide/guidediagnosis.cpp:546
 #, kde-format
 msgid "Check the balance and the backlash of both axes: they slow down the return after a dither."
-msgstr "Vérifiez l'équilibrage et le jeu des deux axes : ils ralentissent le retour après un décalage."
+msgstr "Vérifiez l'équilibrage et le jeu des deux axes : ils ralentissent le retour après un décalage."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:547
@@ -28638,7 +28638,7 @@ msgstr "Augmenter la vitesse de guidage de la monture"
 #: ekos/guide/guidediagnosis.cpp:782
 #, kde-format
 msgid "The last calibration measured a guide rate of %1x sidereal: the star barely moves for each pulse."
-msgstr "La dernière calibration a mesuré une vitesse de guidage de %1x la vitesse sidérale : l'étoile bouge à peine à chaque impulsion."
+msgstr "La dernière calibration a mesuré une vitesse de guidage de %1x la vitesse sidérale : l'étoile bouge à peine à chaque impulsion."
 
 #. +> trunk5
 #: ekos/guide/guidediagnosis.cpp:784
@@ -28854,15 +28854,15 @@ msgstr "Dérive DEC en arrière…"
 #: ekos/guide/internalguide/calibrationprocess.cpp:498
 #, kde-format
 msgid "Calibration Failed: DEC drift too short."
-msgstr "Échec de la calibration : dérive en DEC trop courte."
+msgstr "Échec de la calibration : dérive en DEC trop courte."
 
 #. +> trunk5
 #: ekos/guide/internalguide/calibrationprocess.cpp:499
 #, kde-format
 msgid "Calibration rejected. DEC drift is too short after %1 iteration. Check for mount, cable, or backlash problems."
 msgid_plural "Calibration rejected. DEC drift is too short after %1 iterations. Check for mount, cable, or backlash problems."
-msgstr[0] "Calibration rejetée. La dérive en DEC est trop courte après %1 itération. Veuillez vérifier la monture, le câble ou des problèmes de jeu."
-msgstr[1] "Calibration rejetée. La dérive en DEC est trop courte après %1 itérations. Veuillez vérifier la monture, le câble ou des problèmes de jeu."
+msgstr[0] "Calibration rejetée. La dérive en DEC est trop courte après %1 itération. Veuillez vérifier la monture, le câble ou des problèmes de jeu."
+msgstr[1] "Calibration rejetée. La dérive en DEC est trop courte après %1 itérations. Veuillez vérifier la monture, le câble ou des problèmes de jeu."
 
 #. +> trunk5
 #: ekos/guide/internalguide/calibrationprocess.cpp:587
