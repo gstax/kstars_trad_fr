@@ -289,5 +289,5 @@ Outils complémentaires pour une passe ponctuelle plus poussée :
   infobulles des options de l'ordonnanceur, calibration du guidage faite avec
   une autre optique, reprise des décalages de filtres, mise à la corbeille dans
   la visionneuse FITS). « Weather grace period » harmonisé en « Période de
-  grâce météo ». Doc et site : rien à traduire. Branche locale
-  `kstars-2026-12-19` prête dans l10n-fr, push et MR à faire.
+  grâce météo ». Doc et site : rien à traduire. Branche `kstars-2026-12-19`,
+  MR !55 : https://invent.kde.org/localization/l10n-fr/-/merge_requests/55
