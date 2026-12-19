@@ -197,6 +197,7 @@ Outils complémentaires pour une passe ponctuelle plus poussée :
 * Settle (décalage) -> Stabilisation ; seeing -> Turbulence
 * AF Overscan -> Sur-balayage ; Maximum travel -> Trajet maximal
 * RA -> AD (DEC inchangé), y compris pour l'argument « %1 is RA or DEC »
+* Grace period (météo) -> Période de grâce
 
 ## Historique
 
@@ -284,3 +285,9 @@ Outils complémentaires pour une passe ponctuelle plus poussée :
   Branche `kstars-2026-12-02`, MR !29, fusionnée le jour même (summit
   identique à notre kstars.po) :
   https://invent.kde.org/localization/l10n-fr/-/merge_requests/29
+* 2026-12-19 : fusion du POT du 2026-12-18 (41 chaînes, 17 fuzzy et 24 vides :
+  infobulles des options de l'ordonnanceur, calibration du guidage faite avec
+  une autre optique, reprise des décalages de filtres, mise à la corbeille dans
+  la visionneuse FITS). « Weather grace period » harmonisé en « Période de
+  grâce météo ». Doc et site : rien à traduire. Branche locale
+  `kstars-2026-12-19` prête dans l10n-fr, push et MR à faire.
