@@ -290,4 +290,5 @@ Outils complémentaires pour une passe ponctuelle plus poussée :
   une autre optique, reprise des décalages de filtres, mise à la corbeille dans
   la visionneuse FITS). « Weather grace period » harmonisé en « Période de
   grâce météo ». Doc et site : rien à traduire. Branche `kstars-2026-12-19`,
-  MR !55 : https://invent.kde.org/localization/l10n-fr/-/merge_requests/55
+  MR !55, fusionnée le jour même (summit identique à notre kstars.po) :
+  https://invent.kde.org/localization/l10n-fr/-/merge_requests/55
